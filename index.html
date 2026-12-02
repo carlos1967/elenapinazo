@@ -44,6 +44,15 @@ button{font:inherit;color:inherit;cursor:pointer}
 .btn.ghost{border-color:rgba(239,230,214,.35);color:var(--ink)}
 .btn.ghost:hover{background:var(--ink);color:var(--bg)}
 
+/* música de fondo: Aria de las Variaciones Goldberg (Bach, 1741) */
+const musica=$('#musica'), MUS_BG=.42, MUS_DUCK=.09;
+let actx=null, mGain=null, musOff=null;
+function initAudio(){if(actx)return;const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;try{actx=new AC();const src=actx.createMediaElementSource(musica);mGain=actx.createGain();mGain.gain.value=0;src.connect(mGain).connect(actx.destination)}catch(e){actx=null;mGain=null}}
+function musicTo(v,t){if(mGain){const n=actx.currentTime;mGain.gain.cancelScheduledValues(n);mGain.gain.setValueAtTime(mGain.gain.value,n);mGain.gain.linearRampToValueAtTime(v,n+t)}else{const from=musica.volume,t0=performance.now();(function f(now){const k=Math.min(1,(now-t0)/(t*1000));musica.volume=from+(v-from)*k;if(k<1)requestAnimationFrame(f)})(t0)}}
+function startMusic(){initAudio();if(actx&&actx.state==='suspended')actx.resume();clearTimeout(musOff);if(!mGain&&musica.paused)musica.volume=0;musica.play().catch(()=>{});musicTo(voz.paused?MUS_BG:MUS_DUCK,voz.paused?3:1.2)}
+function stopMusic(){musicTo(0,.7);clearTimeout(musOff);musOff=setTimeout(()=>musica.pause(),800)}
+document.addEventListener('visibilitychange',()=>{if(document.hidden){musica.pause();if(!voz.paused)voz.pause()}else if(soundOn)startMusic()});
+
 /* entrada */
 #entrada{position:fixed;inset:0;z-index:100;background:var(--bg);display:grid;place-items:center;transition:transform 1.4s cubic-bezier(.77,0,.18,1),opacity 1.4s}
 #entrada.open{transform:translateY(-100%);opacity:.6;pointer-events:none}
@@ -179,11 +188,11 @@ input::placeholder{color:var(--mute)}
 input:focus,select:focus{border-color:var(--gold);outline:none}
 #gracias{margin-top:22px;min-height:24px;color:var(--gold);font:italic 400 20px/1.3 var(--serif)}
 
-footer{padding:56px max(5vw,16px) 36px;display:flex;flex-direction:column;align-items:center;gap:28px;border-top:1px solid var(--line);text-align:center}
+footer{padding:56px max(5vw,16px) 36px;display:flex;flex-direction:column;align-items:center;gap:22px;border-top:1px solid var(--line);text-align:center}
 footer img{width:180px}
 footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;font:400 12px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
 footer nav a{padding:12px 0}
-footer small{color:var(--dim);font-size:13px}
+footer small{color:var(--mute);font-size:13px;max-width:640px}
 
 /* revelado y cursor */
 .js .rv{opacity:0;transform:translateY(28px);transition:opacity 1.3s cubic-bezier(.2,.6,.2,1),transform 1.3s cubic-bezier(.2,.6,.2,1)}
@@ -313,6 +322,7 @@ header nav{display:none}
 <p class="line sig" data-t="18.9">Elena Pinazo.</p>
 <button class="listen" id="escuchar" type="button"><span class="ring" aria-hidden="true"><svg viewBox="0 0 40 40"><circle class="tr" cx="20" cy="20" r="18"></circle><circle class="pg" id="pg" cx="20" cy="20" r="18"></circle></svg><svg id="ico" viewBox="0 0 40 40" style="transform:none"><path d="M16 13 L28 20 L16 27 Z" fill="#C8A46A"></path></svg></span><span id="escTxt">Escuchar el manifiesto</span></button>
 <audio id="voz" src="assets/voz.mp3" preload="auto"></audio>
+<audio id="musica" src="assets/musica-aria-goldberg.mp3" loop preload="none"></audio>
 </div>
 </section>
 
@@ -479,7 +489,8 @@ header nav{display:none}
 <footer>
 <img src="assets/logo-gold.svg" alt="ELENA PINAZO">
 <nav aria-label="Pie de página"><a href="#lista">Contacto</a><a href="#ritual">Envíos y devoluciones</a><a href="#oficio">Cuidado de tu pieza</a><a href="#inicio">Instagram</a></nav>
-<small>© 2026 ELENA PINAZO · Vista previa: las imágenes de ambiente están creadas con IA; las piezas son fotos reales.</small>
+<small>Música: J. S. Bach, Aria de las Variaciones Goldberg (1741), interpretada por Kimiko Ishizaka · Open Goldberg Variations, dominio público.</small>
+<small>© 2026 ELENA PINAZO · Vista previa: imágenes creadas con IA a partir de las piezas reales.</small>
 </footer>
 
 <script>
@@ -498,13 +509,13 @@ let soundOn=false, played=false;
 
 /* entrada */
 const enter=on=>{soundOn=on;setSnd();$('#entrada').classList.add('open');body.classList.remove('locked');cur.play().catch(()=>{});setTimeout(()=>{$('#entrada').style.display='none'},1500)};
-$('#conSonido').addEventListener('click',()=>{enter(true);voz.currentTime=0;playVoz()});
+$('#conSonido').addEventListener('click',()=>{enter(true);startMusic();voz.currentTime=0;playVoz()});
 $('#sinSonido').addEventListener('click',()=>enter(false));
 document.addEventListener('keydown',e=>{if(!$('#entrada').classList.contains('open')&&e.key==='Escape')enter(false)});
 
 /* sonido */
-function setSnd(){snd.classList.toggle('on',soundOn);snd.setAttribute('aria-pressed',soundOn);snd.setAttribute('aria-label',soundOn?'Silenciar':'Activar sonido');if(!soundOn&&!voz.paused)voz.pause()}
-snd.addEventListener('click',()=>{soundOn=!soundOn;setSnd();if(soundOn&&inView($('#manifiesto')))playVoz()});
+function setSnd(){snd.classList.toggle('on',soundOn);snd.setAttribute('aria-pressed',soundOn);snd.setAttribute('aria-label',soundOn?'Silenciar':'Activar sonido');if(!soundOn){if(!voz.paused)voz.pause();stopMusic()}}
+snd.addEventListener('click',()=>{soundOn=!soundOn;setSnd();if(soundOn){startMusic();if(inView($('#manifiesto')))playVoz()}});
 
 /* cabecera y progreso */
 const cab=$('#cab'), prog=$('#prog');
@@ -530,10 +541,10 @@ function setLine(i){lines.forEach((l,k)=>l.classList.toggle('on',k===i))}
 function scrollLines(){let best=-1,bd=1e9;const mid=innerHeight*.5;lines.forEach((l,i)=>{const r=l.getBoundingClientRect();const d=Math.abs(r.top+r.height/2-mid);if(r.bottom>0&&r.top<innerHeight&&d<bd){bd=d;best=i}});setLine(best)}
 const pg=$('#pg'), ico=$('#ico'), escTxt=$('#escTxt'), sub=$('#sub');
 function playVoz(){voz.currentTime=voz.ended?0:voz.currentTime;voz.play().then(()=>{played=true}).catch(()=>{})}
-$('#escuchar').addEventListener('click',()=>{if(voz.paused){soundOn=true;setSnd();playVoz()}else voz.pause()});
-voz.addEventListener('play',()=>{audioDriving=true;escTxt.textContent='Pausar';ico.innerHTML='<path d="M15 13h3v14h-3zM22 13h3v14h-3z" fill="#C8A46A"></path>';tick()});
-voz.addEventListener('pause',()=>{audioDriving=false;sub.textContent='';sub.classList.remove('on');escTxt.textContent='Escuchar el manifiesto';ico.innerHTML='<path d="M16 13 L28 20 L16 27 Z" fill="#C8A46A"></path>'});
-voz.addEventListener('ended',()=>{audioDriving=false;sub.textContent='';sub.classList.remove('on');pg.style.strokeDashoffset=113;voz.currentTime=0;scrollLines()});
+$('#escuchar').addEventListener('click',()=>{if(voz.paused){soundOn=true;setSnd();startMusic();playVoz()}else voz.pause()});
+voz.addEventListener('play',()=>{audioDriving=true;if(soundOn)musicTo(MUS_DUCK,1.2);escTxt.textContent='Pausar';ico.innerHTML='<path d="M15 13h3v14h-3zM22 13h3v14h-3z" fill="#C8A46A"></path>';tick()});
+voz.addEventListener('pause',()=>{audioDriving=false;if(soundOn&&!document.hidden)musicTo(MUS_BG,3);sub.textContent='';sub.classList.remove('on');escTxt.textContent='Escuchar el manifiesto';ico.innerHTML='<path d="M16 13 L28 20 L16 27 Z" fill="#C8A46A"></path>'});
+voz.addEventListener('ended',()=>{audioDriving=false;if(soundOn)musicTo(MUS_BG,3.5);sub.textContent='';sub.classList.remove('on');pg.style.strokeDashoffset=113;voz.currentTime=0;scrollLines()});
 function tick(){if(voz.paused)return;const t=voz.currentTime;let i=0;times.forEach((s,k)=>{if(t>=s)i=k});setLine(i);if(sub.dataset.i!=i){sub.dataset.i=i;sub.textContent=lines[i].textContent;sub.classList.add('on')}if(voz.duration)pg.style.strokeDashoffset=113*(1-t/voz.duration);requestAnimationFrame(tick)}
 const mio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&soundOn&&!played)playVoz()}),{threshold:.35});
 mio.observe($('#manifiesto'));
