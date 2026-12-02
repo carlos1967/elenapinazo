@@ -44,15 +44,6 @@ button{font:inherit;color:inherit;cursor:pointer}
 .btn.ghost{border-color:rgba(239,230,214,.35);color:var(--ink)}
 .btn.ghost:hover{background:var(--ink);color:var(--bg)}
 
-/* música de fondo: Aria de las Variaciones Goldberg (Bach, 1741) */
-const musica=$('#musica'), MUS_BG=.42, MUS_DUCK=.09;
-let actx=null, mGain=null, musOff=null;
-function initAudio(){if(actx)return;const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;try{actx=new AC();const src=actx.createMediaElementSource(musica);mGain=actx.createGain();mGain.gain.value=0;src.connect(mGain).connect(actx.destination)}catch(e){actx=null;mGain=null}}
-function musicTo(v,t){if(mGain){const n=actx.currentTime;mGain.gain.cancelScheduledValues(n);mGain.gain.setValueAtTime(mGain.gain.value,n);mGain.gain.linearRampToValueAtTime(v,n+t)}else{const from=musica.volume,t0=performance.now();(function f(now){const k=Math.min(1,(now-t0)/(t*1000));musica.volume=from+(v-from)*k;if(k<1)requestAnimationFrame(f)})(t0)}}
-function startMusic(){initAudio();if(actx&&actx.state==='suspended')actx.resume();clearTimeout(musOff);if(!mGain&&musica.paused)musica.volume=0;musica.play().catch(()=>{});musicTo(voz.paused?MUS_BG:MUS_DUCK,voz.paused?3:1.2)}
-function stopMusic(){musicTo(0,.7);clearTimeout(musOff);musOff=setTimeout(()=>musica.pause(),800)}
-document.addEventListener('visibilitychange',()=>{if(document.hidden){musica.pause();if(!voz.paused)voz.pause()}else if(soundOn)startMusic()});
-
 /* entrada */
 #entrada{position:fixed;inset:0;z-index:100;background:var(--bg);display:grid;place-items:center;transition:transform 1.4s cubic-bezier(.77,0,.18,1),opacity 1.4s}
 #entrada.open{transform:translateY(-100%);opacity:.6;pointer-events:none}
@@ -506,6 +497,15 @@ cur.src=clips[0];nxt.src=clips[1];nxt.load();
 function swap(){if(swapping)return;swapping=true;ci=(ci+1)%clips.length;nxt.currentTime=0;nxt.play().catch(()=>{});nxt.classList.add('show');cur.classList.remove('show');const old=cur;cur=nxt;nxt=old;setTimeout(()=>{nxt.pause();nxt.src=clips[(ci+1)%clips.length];nxt.load();swapping=false},1400)}
 [$('#va'),$('#vb')].forEach(v=>{v.addEventListener('timeupdate',()=>{if(v===cur&&v.duration&&v.currentTime>v.duration-1.15)swap()});v.addEventListener('ended',()=>{if(v===cur)swap()})});
 let soundOn=false, played=false;
+
+/* música de fondo: Aria de las Variaciones Goldberg (Bach, 1741) */
+const musica=$('#musica'), MUS_BG=.42, MUS_DUCK=.09;
+let actx=null, mGain=null, musOff=null;
+function initAudio(){if(actx)return;const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;try{actx=new AC();const src=actx.createMediaElementSource(musica);mGain=actx.createGain();mGain.gain.value=0;src.connect(mGain).connect(actx.destination)}catch(e){actx=null;mGain=null}}
+function musicTo(v,t){if(mGain){const n=actx.currentTime;mGain.gain.cancelScheduledValues(n);mGain.gain.setValueAtTime(mGain.gain.value,n);mGain.gain.linearRampToValueAtTime(v,n+t)}else{const from=musica.volume,t0=performance.now();(function f(now){const k=Math.min(1,(now-t0)/(t*1000));musica.volume=from+(v-from)*k;if(k<1)requestAnimationFrame(f)})(t0)}}
+function startMusic(){initAudio();if(actx&&actx.state==='suspended')actx.resume();clearTimeout(musOff);if(!mGain&&musica.paused)musica.volume=0;musica.play().catch(()=>{});musicTo(voz.paused?MUS_BG:MUS_DUCK,voz.paused?3:1.2)}
+function stopMusic(){musicTo(0,.7);clearTimeout(musOff);musOff=setTimeout(()=>musica.pause(),800)}
+document.addEventListener('visibilitychange',()=>{if(document.hidden){musica.pause();if(!voz.paused)voz.pause()}else if(soundOn)startMusic()});
 
 /* entrada */
 const enter=on=>{soundOn=on;setSnd();$('#entrada').classList.add('open');body.classList.remove('locked');cur.play().catch(()=>{});setTimeout(()=>{$('#entrada').style.display='none'},1500)};

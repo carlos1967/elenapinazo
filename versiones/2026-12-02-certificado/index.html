@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ELENA PINAZO · La Maison</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Bolsos tejidos a mano, uno a uno, por Elena Pinazo.">
+<meta name="theme-color" content="#0B0A09">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ELENA PINAZO · La Maison">
+<meta property="og:description" content="Bolsos tejidos a mano, uno a uno.">
+<meta property="og:image" content="https://carlos1967.github.io/elenapinazo/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://carlos1967.github.io/elenapinazo/versiones/2026-12-02-certificado/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&family=Allura&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+<style>
+/* VOICE  hushed, nocturnal, a jeweller's window after closing time
+   IDEA   the black band of the ELENA PINAZO bag: gold lettering on black, opened into a night-time maison
+   PICTURE moving film of gold cord and chain, Elena's portrait melting into black, the real pieces under a spotlight
+   COLOUR  near-black #0B0A09, ivory ink #EFE6D6, brand gold #C8A46A, one warm grey
+   TYPE    Cormorant Garamond light for the voice, Jost for the quiet parts
+   LAYOUT  full-screen chapters; on a phone each chapter stacks picture first, words second */
+:root{color-scheme:dark;--bg:#0B0A09;--bg2:#12100E;--ink:#EFE6D6;--mute:#ABA08C;--dim:#6F6657;--gold:#C8A46A;--gold2:#E4C792;--line:rgba(200,164,106,.28);--serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;--sans:'Jost',system-ui,-apple-system,'Segoe UI',sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.65 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+body.locked{overflow:hidden}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+img,video{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:1px solid var(--gold);outline-offset:4px}
+.serif{font-family:var(--serif);font-weight:300}
+.wrap{max-width:1320px;margin:0 auto;padding-inline:max(5vw,16px)}
+.kicker{font:400 12px/1 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:50px;padding:0 30px;border:1px solid var(--gold);background:transparent;color:var(--gold);font:400 12px/1 var(--sans);letter-spacing:.26em;text-transform:uppercase;transition:background .4s,color .4s}
+.btn:hover,.btn.solid{background:var(--gold);color:var(--bg)}
+.btn.solid:hover{background:var(--gold2)}
+.btn.ghost{border-color:rgba(239,230,214,.35);color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--bg)}
+
+/* entrada */
+#entrada{position:fixed;inset:0;z-index:100;background:var(--bg);display:grid;place-items:center;transition:transform 1.4s cubic-bezier(.77,0,.18,1),opacity 1.4s}
+#entrada.open{transform:translateY(-100%);opacity:.6;pointer-events:none}
+.ent{display:flex;flex-direction:column;align-items:center;gap:34px;padding:24px;text-align:center;width:min(820px,100%)}
+.thread{width:min(560px,86vw);height:70px;overflow:visible}
+.thread path{fill:none;stroke:var(--gold);stroke-width:1.1;stroke-dasharray:900;stroke-dashoffset:900;animation:draw 2.6s .2s cubic-bezier(.6,0,.2,1) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.ent-logo{width:min(620px,84vw);clip-path:inset(0 100% 0 0);animation:unveil 1.8s 1.2s cubic-bezier(.6,0,.2,1) forwards}
+@keyframes unveil{to{clip-path:inset(0 0 0 0)}}
+.ent p{margin:0;font:italic 300 clamp(20px,2.4vw,28px)/1.3 var(--serif);color:var(--mute);opacity:0;animation:fade 1.2s 2.6s forwards}
+.ent .acts{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;opacity:0;animation:fade 1.2s 3s forwards}
+.ent small{font-size:13px;color:var(--dim);opacity:0;animation:fade 1.2s 3.3s forwards}
+@keyframes fade{to{opacity:1}}
+
+/* cabecera */
+header{position:fixed;inset:0 0 auto;z-index:50;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;padding:18px max(4vw,16px);transition:background .5s,padding .5s,border-color .5s;border-bottom:1px solid transparent}
+header.solid{background:rgba(11,10,9,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding-block:12px;border-color:var(--line)}
+header nav{display:flex;gap:26px;font:400 12px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase}
+header nav a{color:var(--mute);transition:color .3s;padding:14px 0}
+header nav a:hover{color:var(--gold)}
+.h-logo img{width:clamp(150px,16vw,210px)}
+.h-right{display:flex;justify-content:flex-end;align-items:center;gap:10px}
+.h-right .btn{min-height:44px;padding:0 20px;font-size:11px}
+.snd{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 14px;border:1px solid var(--line);background:none;font:400 11px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--mute)}
+.bars{display:flex;gap:2px;align-items:flex-end;height:12px}
+.bars i{width:2px;height:3px;background:var(--gold);transition:height .3s}
+.snd.on .bars i{animation:eq 1s infinite ease-in-out alternate}
+.snd.on .bars i:nth-child(2){animation-delay:.2s}.snd.on .bars i:nth-child(3){animation-delay:.4s}.snd.on .bars i:nth-child(4){animation-delay:.1s}
+@keyframes eq{from{height:3px}to{height:12px}}
+#prog{position:fixed;top:0;left:0;height:1px;width:100%;background:var(--gold);transform-origin:0 50%;transform:scaleX(0);z-index:60}
+
+/* portada */
+#inicio{position:relative;height:100svh;min-height:560px;overflow:hidden;display:grid;place-items:center}
+#inicio video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s ease}
+#inicio video.show{opacity:1}
+.reel{position:absolute;inset:0;transform:scale(1.04);will-change:transform}
+#inicio::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 48%,rgba(11,10,9,.42),rgba(11,10,9,.82) 72%),linear-gradient(to bottom,rgba(11,10,9,.55),transparent 30%,transparent 62%,var(--bg))}
+.hero{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:26px;padding:0 20px;text-align:center}
+.hero img{width:min(600px,78vw);filter:drop-shadow(0 2px 24px rgba(0,0,0,.6))}
+.hero h1{margin:0;font:italic 300 clamp(21px,2.3vw,32px)/1.2 var(--serif);color:var(--ink);text-wrap:balance}
+.sub{position:absolute;left:50%;bottom:118px;transform:translateX(-50%);z-index:3;width:min(760px,90vw);margin:0;text-align:center;font:italic 300 clamp(20px,2.2vw,30px)/1.3 var(--serif);color:var(--ink);opacity:0;transition:opacity .6s;text-shadow:0 2px 18px rgba(0,0,0,.8)}
+.sub.on{opacity:1}
+.cue{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);z-index:2;display:flex;flex-direction:column;align-items:center;gap:12px;font:400 11px/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--mute)}
+.cue span{width:1px;height:56px;background:linear-gradient(var(--gold),transparent);animation:cue 2.4s infinite}
+@keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* manifiesto */
+#manifiesto{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);background:var(--bg)}
+.m-pic{position:sticky;top:0;height:100svh;overflow:hidden}
+.m-pic img{width:100%;height:100%;object-fit:cover;object-position:60% 30%;-webkit-mask-image:linear-gradient(to right,#000 70%,transparent);mask-image:linear-gradient(to right,#000 70%,transparent)}
+.m-txt{padding:16vh max(6vw,16px) 18vh 3vw;display:flex;flex-direction:column}
+.m-txt .kicker{margin-bottom:6vh}
+.line{margin:0;padding:8vh 0;max-width:620px;font:300 clamp(26px,2.9vw,44px)/1.18 var(--serif);color:var(--dim);transition:color .9s,transform .9s;text-wrap:balance}
+.line.on{color:var(--ink)}
+.line.on em,.line em{font-style:italic}
+.line.sig.on{color:var(--gold)}
+.listen{align-self:flex-start;margin-top:4vh;display:inline-flex;align-items:center;gap:16px;min-height:56px;padding:0 24px 0 8px;border:1px solid var(--line);background:none;font:400 12px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.ring{width:40px;height:40px;position:relative;display:grid;place-items:center}
+.ring svg{position:absolute;inset:0;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:1}
+.ring .tr{stroke:var(--line)}.ring .pg{stroke:var(--gold);stroke-dasharray:113;stroke-dashoffset:113}
+
+/* artesana */
+#artesana{position:relative;overflow:hidden;background:var(--bg);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center;gap:clamp(24px,4vw,64px);padding:clamp(64px,10vh,110px) max(5vw,16px);max-width:1440px;margin:0 auto}
+.a-pic{position:relative;order:2;height:min(82svh,780px);overflow:hidden}
+.a-pic img{width:100%;height:112%;object-fit:cover;object-position:50% 18%;will-change:transform;-webkit-mask-image:linear-gradient(to left,#000 62%,transparent),linear-gradient(to top,transparent,#000 18%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to left,#000 62%,transparent),linear-gradient(to top,transparent,#000 18%);mask-composite:intersect}
+.a-txt{position:relative;z-index:2;order:1;display:flex;flex-direction:column;gap:22px}
+.a-txt h2{margin:0;font:300 clamp(52px,6.6vw,108px)/.9 var(--serif);letter-spacing:-.015em}
+.a-txt h2 em{display:block;padding-left:.55em;color:var(--gold);font-style:italic}
+.a-txt p{margin:0;max-width:420px;color:var(--mute);font-size:16px}
+.rule{width:80px;height:1px;background:var(--gold)}
+.a-txt blockquote{margin:0;font:italic 300 clamp(21px,1.9vw,28px)/1.3 var(--serif);color:var(--ink);max-width:420px;padding-left:20px;border-left:1px solid var(--line)}
+
+/* oficio */
+#oficio{padding:clamp(80px,12vh,140px) 0 clamp(60px,10vh,120px);background:var(--bg2);border-block:1px solid var(--line)}
+.o-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:44px}
+.o-head h2{margin:0;font:300 clamp(38px,4.2vw,64px)/1.02 var(--serif)}
+.o-head p{margin:10px 0 0;color:var(--mute);max-width:440px}
+.arrows{display:flex;gap:10px}
+.arrows button{width:52px;height:52px;border:1px solid var(--line);background:none;display:grid;place-items:center;transition:border-color .3s,background .3s}
+.arrows button:hover{border-color:var(--gold);background:rgba(200,164,106,.08)}
+.track{display:flex;gap:clamp(14px,2vw,28px);overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(5vw,16px) 8px;scrollbar-width:none;outline:none}
+.track::-webkit-scrollbar{display:none}
+.card{flex:0 0 min(72vw,860px);scroll-snap-align:center;position:relative;aspect-ratio:16/10;overflow:hidden;margin:0;background:#000}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform 2.4s cubic-bezier(.2,.6,.2,1)}
+.card:hover img{transform:scale(1.06)}
+.card figcaption{position:absolute;left:0;right:0;bottom:0;padding:clamp(20px,3vw,40px);background:linear-gradient(transparent,rgba(11,10,9,.9));display:flex;flex-direction:column;gap:6px}
+.card b{font:300 clamp(28px,3vw,44px)/1 var(--serif)}
+.card span{color:var(--mute);font-size:15px;max-width:460px}
+
+/* interludio */
+#interludio{position:relative;height:84svh;min-height:460px;overflow:hidden;display:grid;place-items:center}
+#interludio video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#interludio::after{content:"";position:absolute;inset:0;background:linear-gradient(var(--bg2),transparent 25%,transparent 70%,var(--bg)),radial-gradient(ellipse at center,transparent 30%,rgba(11,10,9,.6))}
+#interludio p{position:relative;z-index:2;margin:0;padding:0 20px;text-align:center;font:italic 300 clamp(30px,3.8vw,58px)/1.08 var(--serif);text-wrap:balance;text-shadow:0 2px 30px rgba(0,0,0,.7)}
+
+/* piezas */
+#piezas{position:relative;padding:clamp(80px,12vh,150px) 0;background:radial-gradient(520px circle at var(--mx,50%) var(--my,40%),rgba(200,164,106,.13),transparent 70%),var(--bg)}
+.p-head{text-align:center;margin-bottom:clamp(40px,7vh,80px);display:flex;flex-direction:column;align-items:center;gap:18px}
+.p-head h2{margin:0;font:300 clamp(40px,4.6vw,72px)/1.02 var(--serif)}
+.p-head p{margin:0;color:var(--mute);max-width:520px}
+.pieces{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:clamp(28px,4vw,56px);max-width:1120px;margin:0 auto}
+.piece{display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px}
+.stage{width:100%;aspect-ratio:1/1;display:grid;place-items:center;perspective:900px;background:radial-gradient(closest-side,rgba(200,164,106,.10),transparent);position:relative}
+.stage::before{content:"";position:absolute;bottom:14%;left:22%;right:22%;height:18px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.85),transparent)}
+.stage img{width:78%;transition:transform .5s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d;filter:drop-shadow(0 30px 40px rgba(0,0,0,.6));position:relative}
+.shot{width:100%;aspect-ratio:4/5;overflow:hidden;margin:0;background:#000;position:relative}
+.shot img{width:100%;height:100%;object-fit:cover;transition:transform 2.6s cubic-bezier(.2,.6,.2,1)}
+
+.shot::after{content:"";position:absolute;inset:14px;border:1px solid rgba(200,164,106,.22);pointer-events:none}
+.piece h3{margin:6px 0 0;font:300 clamp(30px,2.6vw,40px)/1 var(--serif)}
+.piece p{margin:0;color:var(--mute);font-size:15px}
+.piece .avail{font:italic 400 19px/1 var(--serif);color:var(--gold)}
+
+/* ritual */
+#ritual{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:center;gap:clamp(32px,6vw,96px);padding:clamp(70px,10vh,130px) max(5vw,16px);max-width:1320px;margin:0 auto}
+.r-pic{position:relative}
+.r-pic img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:46% 50%}
+.r-txt{display:flex;flex-direction:column;gap:24px}
+.r-txt h2{margin:0;font:300 clamp(36px,3.8vw,60px)/1.05 var(--serif)}
+.r-txt p{margin:0;color:var(--mute);max-width:460px}
+
+/* lista */
+#lista{position:relative;padding:clamp(90px,14vh,160px) max(5vw,16px);text-align:center;border-top:1px solid var(--line);background:linear-gradient(var(--bg),var(--bg2))}
+#lista h2{margin:0 0 18px;font:300 clamp(40px,4.4vw,68px)/1.02 var(--serif)}
+#lista>p{margin:0 auto 40px;color:var(--mute);max-width:480px}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;max-width:760px;margin:0 auto}
+label.v{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+input,select{width:100%;min-height:54px;padding:0 18px;background:transparent;border:1px solid rgba(239,230,214,.3);color:var(--ink);font:300 16px var(--sans);border-radius:0;appearance:none}
+select{background-image:linear-gradient(45deg,transparent 50%,var(--gold) 50%),linear-gradient(135deg,var(--gold) 50%,transparent 50%);background-position:calc(100% - 22px) 24px,calc(100% - 17px) 24px;background-size:5px 5px;background-repeat:no-repeat}
+select option{background:var(--bg)}
+input::placeholder{color:var(--mute)}
+input:focus,select:focus{border-color:var(--gold);outline:none}
+#gracias{margin-top:22px;min-height:24px;color:var(--gold);font:italic 400 20px/1.3 var(--serif)}
+
+footer{padding:56px max(5vw,16px) 36px;display:flex;flex-direction:column;align-items:center;gap:28px;border-top:1px solid var(--line);text-align:center}
+footer img{width:180px}
+footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;font:400 12px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+footer nav a{padding:12px 0}
+footer small{color:var(--dim);font-size:13px}
+
+/* revelado y cursor */
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity 1.3s cubic-bezier(.2,.6,.2,1),transform 1.3s cubic-bezier(.2,.6,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+#cur,#dot{position:fixed;top:0;left:0;pointer-events:none;z-index:95;border-radius:50%;display:none}
+#cur{width:38px;height:38px;margin:-19px 0 0 -19px;border:1px solid var(--gold);transition:width .3s,height .3s,margin .3s,background .3s}
+#dot{width:4px;height:4px;margin:-2px 0 0 -2px;background:var(--gold)}
+#cur.big{width:74px;height:74px;margin:-37px 0 0 -37px;background:rgba(200,164,106,.08)}
+@media (pointer:fine){#cur,#dot{display:block}}
+
+@media (max-width:900px){
+header{grid-template-columns:auto 1fr;padding-block:12px}
+header nav{display:none}
+.h-logo{justify-self:start}
+#manifiesto{grid-template-columns:1fr}
+.m-pic{position:relative;height:72svh}
+.m-pic img{-webkit-mask-image:linear-gradient(to bottom,#000 65%,transparent);mask-image:linear-gradient(to bottom,#000 65%,transparent)}
+.m-txt{padding:4vh max(5vw,16px) 12vh}
+.line{padding:7vh 0}
+#artesana{grid-template-columns:1fr;padding-top:0}
+.a-pic{order:1;height:70svh;margin-inline:calc(-1*max(5vw,16px))}
+.a-pic img{height:100%;-webkit-mask-image:linear-gradient(to bottom,#000 62%,transparent);mask-image:linear-gradient(to bottom,#000 62%,transparent)}
+.a-txt{order:2;margin-top:-14svh}
+}
+@media (max-width:600px){
+.snd .lbl{display:none}
+.h-right .btn{display:none}
+.card{flex-basis:86vw}
+}
+@media (prefers-reduced-motion:reduce){
+*,*::before,*::after{animation:none!important;transition:none!important}
+.thread path{stroke-dashoffset:0}.ent-logo{clip-path:none}.ent p,.ent .acts,.ent small{opacity:1}
+.js .rv{opacity:1;transform:none}
+#cur,#dot{display:none!important}
+}
+
+.piece .serial{font:500 11px/1 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+.p-head .hint{font:italic 400 17px/1 var(--serif);color:var(--mute)}
+.shot{cursor:zoom-in}
+.shot img{transform-origin:50% 50%}
+.piece .shot.zoom img{transform:scale(2.4);transition:transform .45s cubic-bezier(.2,.6,.2,1)}
+.piece:hover .shot:not(.zoom) img{transform:scale(1.03)}
+#identidad{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;gap:clamp(32px,6vw,96px);padding:clamp(80px,12vh,140px) max(5vw,16px);background:var(--bg2);border-block:1px solid var(--line)}
+#identidad>*{max-width:640px}
+.i-pic{justify-self:end;width:100%}
+.i-pic img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.i-txt{display:flex;flex-direction:column;gap:22px}
+.i-txt h2{margin:0;font:300 clamp(36px,3.8vw,60px)/1.05 var(--serif)}
+.i-txt>p{margin:0;color:var(--mute);max-width:500px}
+.i-list{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.i-list li{display:grid;grid-template-columns:130px 1fr;gap:18px;padding:16px 0;border-bottom:1px solid var(--line)}
+.i-list b{font:400 21px/1.2 var(--serif);color:var(--gold)}
+.i-list span{color:var(--mute);font-size:15px}
+.i-txt .verify{display:flex;flex-direction:column;gap:12px;margin:8px 0 0;max-width:none;grid-template-columns:none}
+.verify label{font:500 11px/1 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--mute)}
+.v-row{display:flex;gap:12px;flex-wrap:wrap}
+.v-row input{width:auto;flex:1 1 200px;min-height:48px;background:transparent;border:1px solid var(--line);color:var(--ink);padding:0 16px;font:400 18px/1 var(--serif);letter-spacing:.08em}
+.v-row input:focus-visible{outline:1px solid var(--gold);outline-offset:2px}
+.v-msg{margin:0;min-height:1.4em;font:italic 400 18px/1.4 var(--serif);color:var(--gold)}
+@media (max-width:860px){#identidad,#ritual{grid-template-columns:1fr}.i-pic{justify-self:center;max-width:520px}.i-list li{grid-template-columns:1fr;gap:4px}}
+
+#certificado,#identidad,.sheet{font-variant-numeric:lining-nums}
+#certificado{padding:clamp(80px,12vh,140px) max(5vw,16px);display:flex;flex-direction:column;align-items:center;gap:clamp(36px,6vh,64px)}
+.c-head{text-align:center;display:flex;flex-direction:column;align-items:center;gap:16px;max-width:640px}
+.c-head h2{margin:0;font:300 clamp(36px,3.8vw,60px)/1.05 var(--serif)}
+.c-head p{margin:0;color:var(--mute)}
+.c-stage{display:grid;grid-template-columns:minmax(0,420fr) minmax(0,559fr);gap:clamp(28px,5vw,72px);align-items:end;width:100%;max-width:1060px}
+.c-item{margin:0;display:flex;flex-direction:column;gap:16px}
+.c-item figcaption{text-align:center;font:italic 400 18px/1.3 var(--serif);color:var(--mute)}
+.fit{position:relative;width:100%;overflow:hidden}
+.fit>.sheet{transform:scale(var(--s,1));transform-origin:0 0}
+.c-cert .fit{box-shadow:0 30px 60px rgba(0,0,0,.55)}
+.c-case .fit{overflow:visible}
+.lino{background-color:#171411;background-image:url(assets/lino-negro.jpg);background-size:256px 256px}
+.papel{background-color:#F4EEE3;background-image:url(assets/papel.jpg);background-size:320px 320px}
+@media (max-width:760px){.c-stage{grid-template-columns:1fr;max-width:440px}}
+</style>
+</head>
+<body class="locked">
+<noscript><style>#entrada{display:none}body{overflow:auto}</style></noscript>
+
+<div id="entrada" role="dialog" aria-modal="true" aria-label="Bienvenida a ELENA PINAZO">
+<div class="ent">
+<svg class="thread" viewBox="0 0 560 70" aria-hidden="true"><path d="M0 40 C 90 40, 140 10, 210 30 S 300 64, 330 36 C 350 18, 372 18, 380 34 C 388 50, 366 58, 356 44 C 346 30, 380 24, 420 32 S 500 44, 560 30"/></svg>
+<img class="ent-logo" src="assets/logo-gold.svg" alt="ELENA PINAZO">
+<p>Bolsos tejidos a mano, uno a uno</p>
+<div class="acts">
+<button class="btn solid" id="conSonido" type="button">Entrar con sonido</button>
+<button class="btn ghost" id="sinSonido" type="button">Entrar en silencio</button>
+</div>
+<small>Recomendado con auriculares</small>
+</div>
+</div>
+
+<div id="prog" aria-hidden="true"></div>
+<div id="cur" aria-hidden="true"></div><div id="dot" aria-hidden="true"></div>
+
+<header id="cab">
+<nav aria-label="Principal"><a href="#artesana">La artesana</a><a href="#oficio">El oficio</a><a href="#piezas">Las piezas</a><a href="#identidad">Identidad</a></nav>
+<a class="h-logo" href="#inicio" aria-label="ELENA PINAZO, inicio"><img src="assets/logo-gold.svg" alt="ELENA PINAZO"></a>
+<div class="h-right">
+<button class="snd" id="snd" type="button" aria-pressed="false" aria-label="Activar sonido"><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="lbl">Sonido</span></button>
+<a class="btn" href="#lista">Lista privada</a>
+</div>
+</header>
+
+<main>
+<section id="inicio" aria-label="Portada">
+<div class="reel" id="reel" aria-hidden="true"><video id="va" class="show" muted playsinline preload="auto" poster="assets/tejido-poster.jpg"></video><video id="vb" muted playsinline preload="auto"></video></div>
+<div class="hero">
+<img src="assets/logo-gold.svg" alt="ELENA PINAZO">
+<h1>Lo extraordinario se teje despacio</h1>
+</div>
+<p id="sub" class="sub"></p>
+<div class="cue" aria-hidden="true">Descubrir<span></span></div>
+</section>
+
+<section id="manifiesto" aria-label="Manifiesto">
+<div class="m-pic"><img src="assets/elena-manifiesto.jpg" alt="Retrato en blanco y negro de Elena Pinazo, con la mano bajo la barbilla"></div>
+<div class="m-txt">
+<span class="kicker">El manifiesto</span>
+<p class="line" data-t="0">Hay cosas que no se fabrican. <em>Se tejen.</em></p>
+<p class="line" data-t="3.9">Hilo a hilo. Punto a punto.</p>
+<p class="line" data-t="6.9">Con las manos, y con el tiempo que hace falta.</p>
+<p class="line" data-t="10.5">Cada pieza nace de las manos de Elena, y por eso lleva su nombre.</p>
+<p class="line" data-t="15.4">Porque el verdadero lujo <em>no tiene prisa.</em></p>
+<p class="line sig" data-t="18.9">Elena Pinazo.</p>
+<button class="listen" id="escuchar" type="button"><span class="ring" aria-hidden="true"><svg viewBox="0 0 40 40"><circle class="tr" cx="20" cy="20" r="18"></circle><circle class="pg" id="pg" cx="20" cy="20" r="18"></circle></svg><svg id="ico" viewBox="0 0 40 40" style="transform:none"><path d="M16 13 L28 20 L16 27 Z" fill="#C8A46A"></path></svg></span><span id="escTxt">Escuchar el manifiesto</span></button>
+<audio id="voz" src="assets/voz.mp3" preload="auto"></audio>
+</div>
+</section>
+
+<section id="artesana" aria-label="La artesana">
+<div class="a-pic"><img data-speed="-0.08" src="assets/elena-artesana.jpg" alt="Elena Pinazo con jersey negro de punto, retrato en penumbra"></div>
+<div class="a-txt">
+<span class="kicker rv">La artesana · La autora</span>
+<h2 class="rv">Elena <em>Pinazo</em></h2>
+<div class="rule rv"></div>
+<p class="rv">Elena elige cada hilo, teje cada punto y remata cada pieza en su atelier, una a una. No hay dos bolsos iguales, porque no hay dos tardes iguales.</p>
+<blockquote class="rv">Cada bolso lleva su nombre porque lleva sus manos.</blockquote>
+</div>
+</section>
+
+<section id="oficio" aria-label="El oficio">
+<div class="wrap o-head">
+<div><span class="kicker">El oficio</span><h2 class="rv">Del hilo a la pieza</h2><p>Desliza para recorrer el atelier.</p></div>
+<div class="arrows"><button type="button" id="prev" aria-label="Anterior"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C8A46A" stroke-width="1.2" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></button><button type="button" id="next" aria-label="Siguiente"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C8A46A" stroke-width="1.2" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg></button></div>
+</div>
+<div class="track" id="track" tabindex="0" aria-label="Galería del oficio">
+<figure class="card"><img src="assets/hilos.jpg" alt="Carretes de cordón de seda negro, camel y champán junto a un ganchillo de latón y una cadena dorada" loading="lazy"><figcaption><b>El hilo</b><span>Todo empieza eligiendo el cordón: su color, su brillo, su caída.</span></figcaption></figure>
+<figure class="card"><img src="assets/manos-1.jpg" alt="Manos tejiendo un panel de rombos con cordón dorado" loading="lazy"><figcaption><b>Las manos</b><span>Punto a punto, sin máquinas. Solo manos y paciencia.</span></figcaption></figure>
+<figure class="card"><img src="assets/manos-2.jpg" alt="Manos tirando del cordón dorado mientras tejen" loading="lazy"><figcaption><b>El tiempo</b><span>Una pieza no se apresura. Se termina cuando está perfecta.</span></figcaption></figure>
+<figure class="card"><img src="assets/macro-chapa.jpg" alt="Placa de oro pulido con ELENA PINAZO grabado sobre el tejido de rombos camel" loading="lazy"><figcaption><b>La firma</b><span>Una barra de oro pulido con el nombre grabado. Cada pieza la lleva.</span></figcaption></figure>
+</div>
+</section>
+
+<section id="interludio" aria-label="Interludio">
+<video id="v2" src="assets/cadena.mp4" poster="assets/cadena-poster.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video>
+<p class="rv">Cada detalle, elegido a mano.</p>
+</section>
+
+<section id="piezas" aria-label="Las piezas">
+<div class="wrap">
+<div class="p-head"><span class="kicker">Colección 01</span><h2 class="rv">Las piezas</h2><p>Dos bandoleras tejidas a mano. Cada una con su placa ELENA PINAZO y su propio número de pieza.</p><span class="hint">Pasa el cursor sobre la foto para ver el detalle</span></div>
+<div class="pieces">
+<article class="piece rv">
+<figure class="shot"><img src="assets/pieza-noir.jpg" alt="Bandolera Noir: tejido fruncido negro con cierre de giro dorado, placa ELENA PINAZO grabada y chapita colgante con el número 0027" loading="lazy"></figure>
+<span class="serial">Pieza Nº 0027</span>
+<h3>Bandolera Noir</h3>
+<p>Tejido fruncido con brillo de satén · Cierre de giro y placa grabada</p>
+<span class="avail">Disponible bajo petición</span>
+<button class="btn pedir" type="button" data-p="Bandolera Noir">Solicitar la pieza</button>
+</article>
+<article class="piece rv">
+<figure class="shot"><img src="assets/pieza-camel.jpg" alt="Bandolera Camel: tejido de rombos en cordón camel con placa ELENA PINAZO grabada y chapita colgante con el número 0014" loading="lazy"></figure>
+<span class="serial">Pieza Nº 0014</span>
+<h3>Bandolera Camel</h3>
+<p>Punto de rombos en cordón camel · Placa ELENA PINAZO grabada</p>
+<span class="avail">Disponible bajo petición</span>
+<button class="btn pedir" type="button" data-p="Bandolera Camel">Solicitar la pieza</button>
+</article>
+</div>
+</div>
+</section>
+
+<section id="identidad" aria-label="Número de pieza">
+<div class="i-pic rv"><img src="assets/identidad.jpg" alt="Chapita dorada colgante grabada con ELENA PINAZO, Pieza Nº 0001, Hecho a mano 2026" loading="lazy"></div>
+<div class="i-txt">
+<span class="kicker">Identidad</span>
+<h2 class="rv">Cada pieza tiene su propio número</h2>
+<p class="rv">Ningún bolso ELENA PINAZO es igual a otro. Por eso cada uno nace con su número, grabado en una chapita de oro que cuelga de su cadena. Es su documento de identidad.</p>
+<ul class="i-list">
+<li><b>Nº grabado</b><span>En la chapita colgante, junto al nombre de la Maison y el año en que se tejió.</span></li>
+<li><b>Certificado</b><span>Firmado por Elena, con el mismo número, la fecha y los materiales de la pieza.</span></li>
+<li><b>Registro</b><span>Cada número queda inscrito en el libro de la Maison, a nombre de su dueña.</span></li>
+</ul>
+<form class="verify" id="verify" novalidate>
+<label for="vnum">Verifica tu pieza</label>
+<div class="v-row"><input id="vnum" name="vnum" inputmode="numeric" autocomplete="off" maxlength="6" placeholder="Nº de pieza, p. ej. 0014"><button class="btn" type="submit">Verificar</button></div>
+<p class="v-msg" id="vmsg" aria-live="polite"></p>
+</form>
+</div>
+</section>
+
+<section id="certificado" aria-label="Certificado de autenticidad">
+<div class="c-head"><span class="kicker">Certificado de autenticidad</span><h2 class="rv">Su número, por escrito y para siempre</h2><p class="rv">Cada pieza viaja con su certificado, firmado por Elena y guardado en un estuche rígido que lo protege del polvo, la luz y los golpes. Por fuera, una chapa grabada con su número lo identifica.</p></div>
+<div class="c-stage">
+<figure class="c-item c-case rv"><div class="fit" data-w="420" style="aspect-ratio:420/580">
+<div class="lino sheet" style="position: absolute; left: 0; top: 0; width: 420px; height: 580px; border-radius: 5px; box-shadow: inset 0 1px 0 rgba(255,255,255,.07), inset 0 0 0 1px rgba(255,255,255,.035), inset 0 -10px 18px rgba(0,0,0,.45), 0 30px 60px rgba(0,0,0,.55)">
+<div aria-hidden="true" style="position: absolute; inset: 18px; border: 1px solid rgba(200,164,106,.30); border-radius: 2px"></div>
+<img src="assets/logo-gold.svg" alt="ELENA PINAZO, estampado en oro" style="position: absolute; left: 75px; top: 118px; width: 270px; height: auto; filter: drop-shadow(0 1px 0 rgba(0,0,0,.7))">
+<span style="position: absolute; left: 0; right: 0; top: 160px; text-align: center; font-size: 10px; letter-spacing: .42em; text-transform: uppercase; color: #C8A46A">Certificado de autenticidad</span>
+<div aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 318px; height: 44px; background: repeating-linear-gradient(90deg, #0C0A08 0 2px, #1A1612 2px 4px); box-shadow: 0 2px 6px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.08), inset 0 -1px 0 rgba(0,0,0,.6)"></div>
+<img src="assets/lacre.webp" alt="Lacre dorado con ELENA PINAZO, Hecho a mano y el número 0014" style="position: absolute; left: 132px; top: 262px; width: 156px; height: auto; filter: drop-shadow(0 6px 8px rgba(0,0,0,.55))">
+<img src="assets/chapa-certificado.webp" alt="Chapa dorada grabada: CERTIFICADO · Nº 0014" style="position: absolute; left: 80px; top: 470px; width: 260px; height: auto; filter: drop-shadow(0 3px 4px rgba(0,0,0,.6))">
+</div>
+</div><figcaption>El estuche · chapa grabada y lacre con el número</figcaption></figure>
+<figure class="c-item c-cert rv"><div class="fit" data-w="559" style="aspect-ratio:559/794">
+<div class="papel sheet" style="width: 559px; height: 794px; position: absolute; left: 0; top: 0; overflow: hidden; box-sizing: border-box; font-family: 'Jost', system-ui, sans-serif; color: #14110E">
+<div aria-hidden="true" style="position: absolute; inset: 18px; border: 1px solid #B39256"></div>
+<div aria-hidden="true" style="position: absolute; inset: 24px; border: 1px solid rgba(179,146,86,.45)"></div>
+
+<div style="position: absolute; left: 48px; right: 48px; top: 58px; display: flex; flex-direction: column; align-items: center; gap: 12px">
+<img src="assets/logo-gold.svg" alt="ELENA PINAZO" style="width: 290px; height: auto">
+<span style="font-size: 12px; letter-spacing: .34em; text-transform: uppercase; color: #6E6455">Certificado de autenticidad</span>
+<div aria-hidden="true" style="display: flex; align-items: center; gap: 8px; margin-top: 2px">
+<span style="width: 70px; height: 1px; background: #B39256"></span>
+<span style="width: 6px; height: 6px; background: #B39256; transform: rotate(45deg)"></span>
+<span style="width: 70px; height: 1px; background: #B39256"></span>
+</div>
+<p style="margin: 4px 0 0; font: 300 46px/1 'Cormorant Garamond', Georgia, serif; letter-spacing: .01em">Pieza <span style="color: #7E5F2A">Nº 0014</span></p>
+<div style="display: flex; align-items: baseline; gap: 10px; margin-top: 2px">
+<span style="font: italic 400 17px/1 'Cormorant Garamond', Georgia, serif; color: #6E6455">tejida a mano para</span>
+<span style="font: 400 30px/1 'Allura', cursive; color: #1D2A44">[Nombre de su dueña]</span>
+</div>
+</div>
+
+<div style="position: absolute; left: 48px; right: 48px; top: 272px; display: flex; gap: 24px; align-items: flex-start">
+<div style="flex: 0 0 196px; height: 246px; border-radius: 98px 98px 3px 3px; overflow: hidden; border: 1px solid #B39256; padding: 5px; box-sizing: border-box">
+<img src="assets/retrato-pieza.jpg" alt="Retrato de la pieza Nº 0014, Bandolera Camel" style="width: 100%; height: 100%; object-fit: cover; border-radius: 93px 93px 2px 2px; display: block">
+</div>
+<dl style="margin: 0; flex: 1 1 auto; display: grid; grid-template-columns: repeat(1, minmax(0, 1fr)); gap: 6px">
+<div><dt style="font-size: 12px; line-height: 1.2; letter-spacing: .18em; text-transform: uppercase; color: #6E6455">Modelo</dt><dd style="margin: 1px 0 0; font: 500 17px/1.1 'Cormorant Garamond', Georgia, serif">Bandolera Camel, punto de rombos</dd></div>
+<div><dt style="font-size: 12px; line-height: 1.2; letter-spacing: .18em; text-transform: uppercase; color: #6E6455">Cordón</dt><dd style="margin: 1px 0 0; font: 500 17px/1.1 'Cormorant Garamond', Georgia, serif">Trenzado, color camel</dd></div>
+<div><dt style="font-size: 12px; line-height: 1.2; letter-spacing: .18em; text-transform: uppercase; color: #6E6455">Herrajes</dt><dd style="margin: 1px 0 0; font: 500 17px/1.1 'Cormorant Garamond', Georgia, serif">Cadena y placa doradas</dd></div>
+<div><dt style="font-size: 12px; line-height: 1.2; letter-spacing: .18em; text-transform: uppercase; color: #6E6455">Comenzada · Terminada</dt><dd style="margin: 1px 0 0; font: 500 17px/1.1 'Cormorant Garamond', Georgia, serif">6 oct · 14 oct 2026</dd></div>
+<div><dt style="font-size: 12px; line-height: 1.2; letter-spacing: .18em; text-transform: uppercase; color: #6E6455">Horas de trabajo</dt><dd style="margin: 1px 0 0; font: 500 17px/1.1 'Cormorant Garamond', Georgia, serif">38</dd></div>
+<div><dt style="font-size: 12px; line-height: 1.2; letter-spacing: .18em; text-transform: uppercase; color: #6E6455">Tejida en</dt><dd style="margin: 1px 0 0; font: 500 17px/1.1 'Cormorant Garamond', Georgia, serif">Valencia</dd></div>
+</dl>
+</div>
+
+<p style="position: absolute; left: 64px; right: 64px; top: 536px; margin: 0; text-align: center; font: italic 400 17px/1.4 'Cormorant Garamond', Georgia, serif; color: #2B241C; text-wrap: balance">Certifico que esta pieza ha sido tejida a mano por mí, punto a punto, de principio a fin. No existe otra igual.</p>
+
+<div style="position: absolute; left: 48px; right: 48px; top: 598px; display: flex; flex-direction: column; align-items: center">
+<span style="font: 400 50px/1 'Mrs Saint Delafield', cursive; color: #1D2A44; margin-bottom: -6px">Elena Pinazo</span>
+<span aria-hidden="true" style="width: 210px; height: 1px; background: #6E6455"></span>
+<span style="margin-top: 7px; font-size: 12px; letter-spacing: .26em; text-transform: uppercase; color: #6E6455">Elena Pinazo · Artesana y autora</span>
+</div>
+
+<div style="position: absolute; left: 48px; right: 48px; top: 708px; padding-top: 10px; border-top: 1px solid rgba(179,146,86,.6); display: flex; justify-content: space-between; gap: 12px; font-size: 12px; letter-spacing: .08em; color: #6E6455">
+<span>Registro de la Maison · <b style="font-weight: 500; color: #14110E">Nº 0014</b></span>
+<span>Código de verificación · <b style="font-weight: 500; color: #14110E">7K3Q-58MX</b></span>
+</div>
+</div>
+</div><figcaption>El certificado · Pieza Nº 0014</figcaption></figure>
+</div>
+</section>
+
+<section id="ritual" aria-label="El ritual">
+<div class="r-pic rv"><img src="assets/ritual.jpg" alt="Bolsa blanca ELENA PINAZO con banda negra y el logotipo dorado, papel de seda estampado y una bandolera negra con cadena" loading="lazy"></div>
+<div class="r-txt">
+<span class="kicker">El ritual</span>
+<h2 class="rv">Abrirla también es parte de la pieza</h2>
+<p class="rv">Cada bolso viaja en su bolsa ELENA PINAZO, envuelto en papel de seda. Para regalar, o para regalarse.</p>
+</div>
+</section>
+
+<section id="lista" aria-label="Lista privada">
+<span class="kicker">Lista privada</span>
+<h2 class="rv">Antes que nadie</h2>
+<p>Las piezas son pocas. Quien está en la lista las conoce primero.</p>
+<form id="f" novalidate>
+<label class="v" for="email">Correo electrónico</label>
+<input id="email" type="email" placeholder="Tu correo electrónico" autocomplete="email" required>
+<label class="v" for="interes">Pieza que te interesa</label>
+<select id="interes"><option>Todas las piezas</option><option>Bandolera Noir</option><option>Bandolera Camel</option><option>Próximas creaciones</option></select>
+<button class="btn solid" type="submit">Unirme a la lista</button>
+</form>
+<p id="gracias" role="status"></p>
+</section>
+</main>
+
+<footer>
+<img src="assets/logo-gold.svg" alt="ELENA PINAZO">
+<nav aria-label="Pie de página"><a href="#lista">Contacto</a><a href="#ritual">Envíos y devoluciones</a><a href="#oficio">Cuidado de tu pieza</a><a href="#inicio">Instagram</a></nav>
+<small>© 2026 ELENA PINAZO · Vista previa: las imágenes de ambiente están creadas con IA; las piezas son fotos reales.</small>
+</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.documentElement.classList.add('js');
+const body=document.body, voz=$('#voz'), v2=$('#v2'), snd=$('#snd'), reel=$('#reel');
+/* montaje de portada */
+const clips=['assets/tejido.mp4','assets/ganchillo.mp4','assets/cadena.mp4'];
+let ci=0,cur=$('#va'),nxt=$('#vb'),swapping=false;
+cur.src=clips[0];nxt.src=clips[1];nxt.load();
+function swap(){if(swapping)return;swapping=true;ci=(ci+1)%clips.length;nxt.currentTime=0;nxt.play().catch(()=>{});nxt.classList.add('show');cur.classList.remove('show');const old=cur;cur=nxt;nxt=old;setTimeout(()=>{nxt.pause();nxt.src=clips[(ci+1)%clips.length];nxt.load();swapping=false},1400)}
+[$('#va'),$('#vb')].forEach(v=>{v.addEventListener('timeupdate',()=>{if(v===cur&&v.duration&&v.currentTime>v.duration-1.15)swap()});v.addEventListener('ended',()=>{if(v===cur)swap()})});
+let soundOn=false, played=false;
+
+/* entrada */
+const enter=on=>{soundOn=on;setSnd();$('#entrada').classList.add('open');body.classList.remove('locked');cur.play().catch(()=>{});setTimeout(()=>{$('#entrada').style.display='none'},1500)};
+$('#conSonido').addEventListener('click',()=>{enter(true);voz.currentTime=0;playVoz()});
+$('#sinSonido').addEventListener('click',()=>enter(false));
+document.addEventListener('keydown',e=>{if(!$('#entrada').classList.contains('open')&&e.key==='Escape')enter(false)});
+
+/* sonido */
+function setSnd(){snd.classList.toggle('on',soundOn);snd.setAttribute('aria-pressed',soundOn);snd.setAttribute('aria-label',soundOn?'Silenciar':'Activar sonido');if(!soundOn&&!voz.paused)voz.pause()}
+snd.addEventListener('click',()=>{soundOn=!soundOn;setSnd();if(soundOn&&inView($('#manifiesto')))playVoz()});
+
+/* cabecera y progreso */
+const cab=$('#cab'), prog=$('#prog');
+const pars=$$('[data-speed]');
+let ticking=false;
+function onScroll(){const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;cab.classList.toggle('solid',y>40);prog.style.transform=`scaleX(${h>0?y/h:0})`;
+if(!reduce){reel.style.transform=`scale(${1.04+Math.min(y/innerHeight,1)*.08})`;pars.forEach(el=>{const r=el.parentElement.getBoundingClientRect();el.style.transform=`translateY(${(r.top)*parseFloat(el.dataset.speed)}px)`})}
+if(!audioDriving)scrollLines();ticking=false}
+addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
+
+/* revelado */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+$$('.rv').forEach(el=>io.observe(el));
+const vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting)v.play().catch(()=>{});else v.pause()}),{threshold:.15});
+vio.observe(v2);
+const hio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){if(!body.classList.contains('locked'))cur.play().catch(()=>{})}else cur.pause()}),{threshold:.1});hio.observe($('#inicio'));
+function inView(el){const r=el.getBoundingClientRect();return r.top<innerHeight*.6&&r.bottom>innerHeight*.4}
+
+/* manifiesto */
+const lines=$$('.line'), times=lines.map(l=>parseFloat(l.dataset.t));
+let audioDriving=false;
+function setLine(i){lines.forEach((l,k)=>l.classList.toggle('on',k===i))}
+function scrollLines(){let best=-1,bd=1e9;const mid=innerHeight*.5;lines.forEach((l,i)=>{const r=l.getBoundingClientRect();const d=Math.abs(r.top+r.height/2-mid);if(r.bottom>0&&r.top<innerHeight&&d<bd){bd=d;best=i}});setLine(best)}
+const pg=$('#pg'), ico=$('#ico'), escTxt=$('#escTxt'), sub=$('#sub');
+function playVoz(){voz.currentTime=voz.ended?0:voz.currentTime;voz.play().then(()=>{played=true}).catch(()=>{})}
+$('#escuchar').addEventListener('click',()=>{if(voz.paused){soundOn=true;setSnd();playVoz()}else voz.pause()});
+voz.addEventListener('play',()=>{audioDriving=true;escTxt.textContent='Pausar';ico.innerHTML='<path d="M15 13h3v14h-3zM22 13h3v14h-3z" fill="#C8A46A"></path>';tick()});
+voz.addEventListener('pause',()=>{audioDriving=false;sub.textContent='';sub.classList.remove('on');escTxt.textContent='Escuchar el manifiesto';ico.innerHTML='<path d="M16 13 L28 20 L16 27 Z" fill="#C8A46A"></path>'});
+voz.addEventListener('ended',()=>{audioDriving=false;sub.textContent='';sub.classList.remove('on');pg.style.strokeDashoffset=113;voz.currentTime=0;scrollLines()});
+function tick(){if(voz.paused)return;const t=voz.currentTime;let i=0;times.forEach((s,k)=>{if(t>=s)i=k});setLine(i);if(sub.dataset.i!=i){sub.dataset.i=i;sub.textContent=lines[i].textContent;sub.classList.add('on')}if(voz.duration)pg.style.strokeDashoffset=113*(1-t/voz.duration);requestAnimationFrame(tick)}
+const mio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&soundOn&&!played)playVoz()}),{threshold:.35});
+mio.observe($('#manifiesto'));
+
+/* galería */
+const track=$('#track');
+const step=d=>{const c=track.querySelector('.card');track.scrollBy({left:d*(c.offsetWidth+24),behavior:reduce?'auto':'smooth'})};
+$('#prev').addEventListener('click',()=>step(-1));$('#next').addEventListener('click',()=>step(1));
+track.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+
+/* piezas: foco de luz e inclinación */
+const pz=$('#piezas');
+pz.addEventListener('pointermove',e=>{const r=pz.getBoundingClientRect();pz.style.setProperty('--mx',(e.clientX-r.left)+'px');pz.style.setProperty('--my',(e.clientY-r.top)+'px')});
+if(!reduce)$$('.stage').forEach(s=>{const im=s.querySelector('img');s.addEventListener('pointermove',e=>{const r=s.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;im.style.transform=`rotateY(${x*14}deg) rotateX(${-y*10}deg) translateY(-8px) scale(1.03)`});s.addEventListener('pointerleave',()=>{im.style.transform=''})});
+/* certificado y estuche: escalar el diseño a su caja */
+const fits=$$('.fit');const fitAll=()=>fits.forEach(f=>f.style.setProperty('--s',f.clientWidth/parseFloat(f.dataset.w)));
+addEventListener('resize',fitAll);fitAll();if(window.ResizeObserver){const ro=new ResizeObserver(fitAll);fits.forEach(f=>ro.observe(f))}
+/* lupa: ver la placa y la chapita numerada de cerca */
+if(matchMedia('(pointer:fine)').matches){$$('.shot').forEach(f=>{const img=f.querySelector('img');
+const mv=e=>{const r=f.getBoundingClientRect();img.style.transformOrigin=((e.clientX-r.left)/r.width*100).toFixed(1)+'% '+((e.clientY-r.top)/r.height*100).toFixed(1)+'%'};
+f.addEventListener('pointerenter',e=>{mv(e);f.classList.add('zoom')});f.addEventListener('pointermove',mv);f.addEventListener('pointerleave',()=>f.classList.remove('zoom'))})}
+else{$$('.shot').forEach(f=>f.addEventListener('click',e=>{const img=f.querySelector('img'),r=f.getBoundingClientRect();img.style.transformOrigin=((e.clientX-r.left)/r.width*100)+'% '+((e.clientY-r.top)/r.height*100)+'%';f.classList.toggle('zoom')}))}
+/* verificación de número de pieza (vista previa: aún sin registro en línea) */
+const demo={'0014':'Bandolera Camel','0027':'Bandolera Noir'};
+$('#verify').addEventListener('submit',e=>{e.preventDefault();const raw=$('#vnum').value.replace(/\D/g,'');const m=$('#vmsg');
+if(!raw){m.textContent='Escribe el número grabado en la chapita de tu pieza.';$('#vnum').focus();return}
+const n=raw.padStart(4,'0').slice(-4);
+m.textContent=demo[n]?'Pieza Nº '+n+' · '+demo[n]+'. Así se verá la verificación cuando abra la tienda.':'La verificación en línea llegará con la apertura de la tienda. Mientras, escríbenos y lo comprobamos en el registro de la Maison.'});
+$$('.pedir').forEach(b=>b.addEventListener('click',()=>{$('#interes').value=b.dataset.p;$('#lista').scrollIntoView({behavior:reduce?'auto':'smooth'});setTimeout(()=>$('#email').focus({preventScroll:true}),700)}));
+
+/* formulario */
+$('#f').addEventListener('submit',e=>{e.preventDefault();const em=$('#email');const g=$('#gracias');if(!em.value||!em.checkValidity()){g.textContent='Escribe un correo válido para apuntarte.';em.focus();return}g.textContent='Vista previa: el alta en la lista se activará cuando abra la tienda.'});
+
+/* cursor */
+if(matchMedia('(pointer:fine)').matches&&!reduce){const cur=$('#cur'),dot=$('#dot');let x=innerWidth/2,y=innerHeight/2,cx=x,cy=y;
+addEventListener('pointermove',e=>{x=e.clientX;y=e.clientY;dot.style.transform=`translate(${x}px,${y}px)`});
+(function loop(){cx+=(x-cx)*.16;cy+=(y-cy)*.16;cur.style.transform=`translate(${cx}px,${cy}px)`;requestAnimationFrame(loop)})();
+$$('a,button,.card,.stage,input,select').forEach(el=>{el.addEventListener('pointerenter',()=>cur.classList.add('big'));el.addEventListener('pointerleave',()=>cur.classList.remove('big'))})}
+
+onScroll();
+}
+</script>
+</body>
+</html>
